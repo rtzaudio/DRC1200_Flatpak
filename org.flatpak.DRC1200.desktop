@@ -2,7 +2,7 @@
 Type=Application
 Name=DRC1200
 Comment=Software remote control application
-Exec=DRC1200
+Exec=/usr/bin/flatpak run org.flatpak.DRC1200
 Icon=org.flatpak.DRC1200
 Terminal=false
 Categories=Utility;
